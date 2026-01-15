@@ -1,0 +1,22 @@
+﻿<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>SSE Demo with DLL call</title>
+</head>
+<body>
+        <h2>SSE Demo</h2>
+    <div id="output"></div>
+
+    <script>
+        var evtSource = new EventSource("SseHandler.ashx");
+
+        evtSource.onmessage = function (event) {
+            document.getElementById("output").innerHTML += event.data + "<br>";
+        };
+
+        evtSource.onerror = function () {
+            console.log("Connection lost");
+        };
+    </script>
+</body>
+</html>

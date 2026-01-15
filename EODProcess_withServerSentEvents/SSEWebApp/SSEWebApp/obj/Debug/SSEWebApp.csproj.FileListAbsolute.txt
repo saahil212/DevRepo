@@ -1,0 +1,5 @@
+D:\Test_Apps\.net 4.7\EODProcess_withServerSentEvents\SSEWebApp\SSEWebApp\bin\SSEWebApp.dll
+D:\Test_Apps\.net 4.7\EODProcess_withServerSentEvents\SSEWebApp\SSEWebApp\bin\SSEWebApp.pdb
+D:\Test_Apps\.net 4.7\EODProcess_withServerSentEvents\SSEWebApp\SSEWebApp\obj\Debug\SSEWebApp.csprojResolveAssemblyReference.cache
+D:\Test_Apps\.net 4.7\EODProcess_withServerSentEvents\SSEWebApp\SSEWebApp\obj\Debug\SSEWebApp.dll
+D:\Test_Apps\.net 4.7\EODProcess_withServerSentEvents\SSEWebApp\SSEWebApp\obj\Debug\SSEWebApp.pdb

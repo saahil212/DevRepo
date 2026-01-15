@@ -1,0 +1,5 @@
+D:\Test_Apps\.net 4.7\EODProcess_withServerSentEvents\SSEWebApp_WithDLL\WEB_DLL\WEB_DLL\bin\Debug\WEB_DLL.dll
+D:\Test_Apps\.net 4.7\EODProcess_withServerSentEvents\SSEWebApp_WithDLL\WEB_DLL\WEB_DLL\bin\Debug\WEB_DLL.pdb
+D:\Test_Apps\.net 4.7\EODProcess_withServerSentEvents\SSEWebApp_WithDLL\WEB_DLL\WEB_DLL\bin\Debug\SRNetLib.dll
+D:\Test_Apps\.net 4.7\EODProcess_withServerSentEvents\SSEWebApp_WithDLL\WEB_DLL\WEB_DLL\obj\Debug\WEB_DLL.dll
+D:\Test_Apps\.net 4.7\EODProcess_withServerSentEvents\SSEWebApp_WithDLL\WEB_DLL\WEB_DLL\obj\Debug\WEB_DLL.pdb

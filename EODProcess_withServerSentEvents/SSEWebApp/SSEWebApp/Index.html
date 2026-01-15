@@ -1,0 +1,23 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Server Sent Events Demo</title>
+</head>
+<body>
+    <h2>Server Sent Events Demo</h2>
+    <div id="output"></div>
+
+    <script>
+        var evtSource = new EventSource("SseHandler.ashx");
+
+        evtSource.onmessage = function (event) {
+            document.getElementById("output").innerHTML += event.data + "<br>";
+        };
+
+        evtSource.onerror = function () {
+            console.log("Connection lost");
+        };
+    </script>
+</body>
+</html>
